@@ -5,6 +5,7 @@ import com.taskflow.ai.config.JwtUtils;
 import com.taskflow.ai.dto.AuthResponse;
 import com.taskflow.ai.dto.LoginRequest;
 import com.taskflow.ai.dto.RegisterRequest;
+import com.taskflow.ai.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
